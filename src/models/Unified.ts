@@ -972,6 +972,9 @@ export interface IApiCall {
 	user_agent?: string;
 	unified_response_time?: number;
 	endapi_response_time?: number;
+	key_id?: string; // The ID of the API key that made this call (never the key itself)
+	auth_method?: TApiCallAuthMethod; // How the call was authenticated
+	user_id?: string; // The workspace user ID for the caller when known (omitted for service keys)
 	query_params?: string[]; // Names of the query-string parameters sent with this API call (eg. updated_gte, offset). Values are not stored.
 }
 
