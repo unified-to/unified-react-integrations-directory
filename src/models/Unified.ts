@@ -1319,6 +1319,14 @@ export interface IIntegrationSupport {
 	virtual_webhook_issue_id?: TSupportInboundType;
 	list_vehicle_id?: TSupportInboundType;
 	virtual_webhook_vehicle_id?: TSupportInboundType;
+	list_building_id?: TSupportInboundType;
+	virtual_webhook_building_id?: TSupportInboundType;
+	list_unit_id?: TSupportInboundType;
+	virtual_webhook_unit_id?: TSupportInboundType;
+	list_lease_id?: TSupportInboundType;
+	virtual_webhook_lease_id?: TSupportInboundType;
+	list_resident_id?: TSupportInboundType;
+	virtual_webhook_resident_id?: TSupportInboundType;
 }
 
 export interface IInvoice {
