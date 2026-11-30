@@ -940,6 +940,17 @@ export const WorkspaceEventType = [
 
 export type TWorkspaceEventType = typeof WorkspaceEventType[number];
 
+export const ApiCallAuthMethod = [
+	'session',
+	'enterprise_managed',
+	'service_key',
+	'api_key',
+	'legacy_api_key',
+	'mcp_connection_token'
+] as const;
+
+export type TApiCallAuthMethod = typeof ApiCallAuthMethod[number];
+
 export interface IApiCall {
 	id?: string; // Unique identifier for this API call
 	created_at?: (string | Date | number); // The date that this object was created
