@@ -524,6 +524,7 @@ export const IntegrationPermission = [
 	'property_workorder_write',
 	'property_prospect_read',
 	'property_prospect_write',
+	'property_rateplan_read',
 	'plm_part_read',
 	'plm_part_write',
 	'plm_bomline_read',
