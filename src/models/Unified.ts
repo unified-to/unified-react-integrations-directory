@@ -1327,6 +1327,7 @@ export interface IIntegrationSupport {
 	virtual_webhook_lease_id?: TSupportInboundType;
 	list_resident_id?: TSupportInboundType;
 	virtual_webhook_resident_id?: TSupportInboundType;
+	list_rateplan_id?: TSupportInboundType;
 }
 
 export interface IInvoice {
