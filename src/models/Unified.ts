@@ -835,6 +835,7 @@ export const ObjectType = [
 	'property_payment',
 	'property_workorder',
 	'property_prospect',
+	'property_rateplan',
 	'plm_part',
 	'plm_bomline',
 	'plm_document',
