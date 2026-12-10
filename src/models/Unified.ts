@@ -63,7 +63,8 @@ export const IntegrationCategory = [
 	'qms',
 	'dms',
 	'fhir',
-	'printing'
+	'printing',
+	'affiliate'
 ] as const;
 
 export type TIntegrationCategory = typeof IntegrationCategory[number];
