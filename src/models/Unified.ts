@@ -1146,6 +1146,8 @@ export interface IIntegrationSupport {
 	list_link_id?: TSupportInboundType;
 	list_project_id?: TSupportInboundType;
 	list_item_variant_id?: TSupportInboundType;
+	list_partner_id?: TSupportInboundType;
+	list_program_id?: TSupportInboundType;
 	list_raw_fields?: TSupportInboundType;
 	list_student_id?: TSupportInboundType;
 	list_class_id?: TSupportInboundType;
@@ -1653,6 +1655,7 @@ export const CATEGORIES: ICategories[] = [
     { category: 'plm', label: 'Product Lifecycle Management' },
     { category: 'qms', label: 'Quality Management' },
     { category: 'dms', label: 'Dealer Management' },
-    { category: 'printing', label: 'Printing' }
+    { category: 'printing', label: 'Printing' },
+    { category: 'affiliate', label: 'Affiliate Marketing' }
 ];
 
