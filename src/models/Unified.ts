@@ -1467,6 +1467,7 @@ export interface IWebhook {
 	workspace_id?: string;
 	connection_id: string;
 	hook_url?: string; // The URL of the webhook
+	callback_url?: string; // Read-only. For native webhooks the integration has no API to register: the URL to paste into the integration's webhook settings. It carries a per-connection security token; deliveries to the plain URL are rejected.
 	object_type: TObjectType; // The object to return (eg. CRM "contact")
 	interval?: number; // Virtual webhooks only. How often (in minutes) Unified.to checks for new or updated records. Minimum 1 on paid plans, 60 on free. Ignored for native webhooks.
 	checked_at: (string | Date | number); // Read-only. The time Unified.to last recorded a check on this webhook. Behaviour varies by webhook implementation, so don't use this field to tell whether a webhook is still running. Use is_healthy, and subscribe to WEBHOOK_UNHEALTHY on the notifications webhook, to monitor health.
