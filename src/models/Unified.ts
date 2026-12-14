@@ -1179,6 +1179,7 @@ export interface IIntegrationSupport {
 	search_linkedinurl?: TSupportInboundType;
 	search_email?: TSupportInboundType;
 	search_domain?: TSupportInboundType;
+	search_id?: TSupportInboundType;
 	list_event_id?: TSupportInboundType;
 	list_meeting_url?: TSupportInboundType;
 	list_start_gte?: TSupportInboundType;
@@ -1193,6 +1194,7 @@ export interface IIntegrationSupport {
 	list_category_id?: TSupportInboundType;
 	list_package_id?: TSupportInboundType;
 	list_expand?: TSupportInboundType;
+	list_employees_gte?: TSupportInboundType;
 	native_webhook_parent_id?: TSupportInboundType;
 	native_webhook_project_id?: TSupportInboundType;
 	native_webhook_company_id?: TSupportInboundType;
