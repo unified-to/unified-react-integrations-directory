@@ -1195,6 +1195,18 @@ export interface IIntegrationSupport {
 	list_package_id?: TSupportInboundType;
 	list_expand?: TSupportInboundType;
 	list_employees_gte?: TSupportInboundType;
+	list_employees_lte?: TSupportInboundType;
+	list_country?: TSupportInboundType;
+	list_tags?: TSupportInboundType;
+	list_last_funded_gte?: TSupportInboundType;
+	list_last_funded_lte?: TSupportInboundType;
+	list_last_funding_amount_gte?: TSupportInboundType;
+	list_last_funding_amount_lte?: TSupportInboundType;
+	list_total_funding_amount_gte?: TSupportInboundType;
+	list_total_funding_amount_lte?: TSupportInboundType;
+	list_last_funding_type?: TSupportInboundType;
+	list_company_domain?: TSupportInboundType;
+	list_title?: TSupportInboundType;
 	native_webhook_parent_id?: TSupportInboundType;
 	native_webhook_project_id?: TSupportInboundType;
 	native_webhook_company_id?: TSupportInboundType;
