@@ -1005,6 +1005,14 @@ export const ApiCallAuthMethod = [
 
 export type TApiCallAuthMethod = typeof ApiCallAuthMethod[number];
 
+export const SupportFulltextType = [
+	'children',
+	'subtree',
+	'both'
+] as const;
+
+export type TSupportFulltextType = typeof SupportFulltextType[number];
+
 export interface IApiCall {
 	id?: string; // Unique identifier for this API call
 	created_at?: (string | Date | number); // The date that this object was created
