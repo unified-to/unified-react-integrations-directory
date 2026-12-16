@@ -1202,6 +1202,7 @@ export interface IIntegrationSupport {
 	list_category_id?: TSupportInboundType;
 	list_package_id?: TSupportInboundType;
 	list_expand?: TSupportInboundType;
+	list_fulltext_type?: TSupportFulltextType; // How deep query and fulltext search with parent_id: children = direct children only (expand is ignored), subtree = every level below, both = direct children unless expand=true
 	list_employees_gte?: TSupportInboundType;
 	list_employees_lte?: TSupportInboundType;
 	list_country?: TSupportInboundType;
