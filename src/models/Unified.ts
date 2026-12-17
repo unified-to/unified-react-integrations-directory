@@ -351,6 +351,7 @@ export const IntegrationPermission = [
 	'calendar_location_read',
 	'enrich_person_read',
 	'enrich_company_read',
+	'enrich_location_read',
 	'ads_ad_read',
 	'ads_ad_write',
 	'ads_campaign_read',
