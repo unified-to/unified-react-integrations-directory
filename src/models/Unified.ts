@@ -719,6 +719,7 @@ export const ObjectType = [
 	'uc_scorecardtemplate',
 	'enrich_person',
 	'enrich_company',
+	'enrich_location',
 	'storage_file',
 	'genai_model',
 	'genai_prompt',
