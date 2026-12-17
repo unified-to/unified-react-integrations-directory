@@ -270,6 +270,8 @@ export const IntegrationPermission = [
 	'genai_model_read',
 	'genai_prompt_read',
 	'genai_prompt_write',
+	'genai_decision_read',
+	'genai_decision_write',
 	'genai_embedding_read',
 	'genai_embedding_write',
 	'genai_task_read',
