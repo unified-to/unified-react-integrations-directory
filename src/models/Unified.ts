@@ -719,6 +719,7 @@ export const ObjectType = [
 	'storage_file',
 	'genai_model',
 	'genai_prompt',
+	'genai_decision',
 	'genai_embedding',
 	'genai_task',
 	'genai_agent',
