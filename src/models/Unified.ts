@@ -1568,7 +1568,7 @@ export interface IWorkspace {
 	billing_locale?: string; // Stripe Customer preferred locale for invoices, receipts, and billing emails (e.g. en, en-GB, zh). @default en
 	stripe_canceling_at?: (string | Date | number);
 	plan_started_at?: (string | Date | number); // Read-only. When the workspace moved to the Pilot plan; Pilot only (paid plans use their Stripe subscription dates)
-	downgrade_to?: I'Pilot' | 'Test'; // Read-only. The plan a paid workspace moves to when its cancelled subscription ends (Pilot or Test)
+	downgrade_to?: string; // Read-only. The plan a paid workspace moves to when its cancelled subscription ends (Pilot or Test)
 	domain?: string; // when set, users of the same domain will auto-join this workspace.  must not be gmail.com or other public domains
 	event_webhook_url?: string;
 	event_webhook_env_urls?: { [path in string]?: string }; // Environment name to event webhook URL
