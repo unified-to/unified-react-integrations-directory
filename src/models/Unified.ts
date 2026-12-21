@@ -1502,6 +1502,7 @@ export interface IUser {
 	workspace_ids: string[]; // A list of all of the user's workspaces
 	environment?: string; // @default Production
 	meta?: unknown;
+	last_login_at?: (string | Date | number); // Read-only. When the user last signed in to the Unified.to app (recorded at most once a day)
 }
 
 export interface IWebhook {
