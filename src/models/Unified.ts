@@ -1661,6 +1661,11 @@ export interface IWorkspaceIpAllowlistEntry {
 	expires_at?: (string | Date | number);
 }
 
+export interface IFieldmappingMapping {
+	name: string; // The key under `mapped` in returned objects
+	source: string; // Dot path to the value in the integration's raw object (eg. properties.favorite_color). Its last part is what the integration is asked for, as in fields=raw.favorite_color
+}
+
 export const CATEGORIES: ICategories[] = [
     { category: 'crm', label: 'CRM' },
     { category: 'martech', label: 'Marketing' },
