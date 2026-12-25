@@ -730,6 +730,7 @@ export const ObjectType = [
 	'genai_organization',
 	'genai_skill',
 	'genai_memory',
+	'genai_conversation',
 	'messaging_message',
 	'messaging_channel',
 	'messaging_event',
