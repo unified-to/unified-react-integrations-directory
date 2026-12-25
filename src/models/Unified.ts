@@ -284,6 +284,7 @@ export const IntegrationPermission = [
 	'genai_skill_write',
 	'genai_memory_read',
 	'genai_memory_write',
+	'genai_conversation_read',
 	'messaging_message_read',
 	'messaging_message_write',
 	'messaging_channel_read',
