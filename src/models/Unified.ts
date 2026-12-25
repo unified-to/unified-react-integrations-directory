@@ -1566,6 +1566,8 @@ export interface IWorkspace {
 	checklist?: unknown;
 	plan_term?: TPlanTerm; // monthly or yearly @default monthly
 	billing_locale?: string; // Stripe Customer preferred locale for invoices, receipts, and billing emails (e.g. en, en-GB, zh). @default en
+	max_overage_cost?: number; // Most overage cost to allow per billing period, in US dollars. When this period's overage would pass it, Unified stops billable API calls (including passthrough and MCP) and pauses all webhooks until the next period. Events that native webhooks receive while paused aren't delivered later. 0 allows no overage; it can't be negative. @default 20000
+	overage_applies?: boolean; // Read-only. True when the workspace is charged overage, so max_overage_cost applies to it
 	stripe_canceling_at?: (string | Date | number);
 	plan_started_at?: (string | Date | number); // Read-only. When the workspace moved to the Pilot plan; Pilot only (paid plans use their Stripe subscription dates)
 	downgrade_to?: string; // Read-only. The plan a paid workspace moves to when its cancelled subscription ends (Pilot or Test)
@@ -1664,6 +1666,17 @@ export interface IWorkspaceIpAllowlistEntry {
 export interface IFieldmappingMapping {
 	name: string; // The key under `mapped` in returned objects
 	source: string; // Dot path to the value in the integration's raw object (eg. properties.favorite_color). Its last part is what the integration is asked for, as in fields=raw.favorite_color
+}
+
+export interface IFieldmapping {
+	id?: string;
+	created_at?: (string | Date | number);
+	updated_at?: (string | Date | number);
+	workspace_id?: string;
+	integration_type: string; // The integration these mappings apply to (eg. hubspot)
+	connection_id?: string; // Apply only to this connection. Leave empty for the workspace default for the integration; a connection's own mappings override the default by name
+	object_type: TObjectType; // The unified object these mappings fill (eg. crm_contact)
+	mappings: IFieldmappingMapping[];
 }
 
 export const CATEGORIES: ICategories[] = [
